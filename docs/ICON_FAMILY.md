@@ -28,6 +28,9 @@ Synth forks of Zed and Warp (`synthet/zed` `assets/ICONS.md`, masters in
 | Driftara Gallery | image-scoring-gallery | Driftara D with a 2x2 photo grid | [`icons/projects/driftara-gallery`](../icons/projects/driftara-gallery) |
 | Driftara Video | video-gallery | Driftara D with a play mark | [`icons/projects/driftara-video`](../icons/projects/driftara-video) |
 | AI Quotas | ai-quotas | 270° gauge ring with a centre dot | [`icons/projects/ai-quotas`](../icons/projects/ai-quotas) |
+| Vexlum Mobile | image-scoring-mobile | label tag with a punched hole | [`icons/projects/vexlum-mobile`](../icons/projects/vexlum-mobile) |
+| Eye Quality Model | image-scoring-model | almond eye with a pupil | [`icons/projects/eye-quality-model`](../icons/projects/eye-quality-model) |
+| Design Tokens | image-scoring-ui | three stepped bars | [`icons/projects/design-tokens`](../icons/projects/design-tokens) |
 | Zed, Warp | synthet/zed, synthet/warp | labyrinth Z, two-panel mark | in those forks (reference implementation) |
 
 Sub-brands share a base shape and differ by an inner glyph (Driftara: the D).
@@ -52,8 +55,9 @@ Wiring by surface:
 - **Gradio / FastAPI:** pass `favicon_path` to `launch()` or serve `favicon.ico` from the static route.
 - **Electron main:** `new BrowserWindow({ icon })` with `app.ico` on Windows and `png/512.png` elsewhere; point the
   builder config (`win.icon`, `mac.icon`, `linux.icon`) at the same files.
-- **Expo:** `expo.icon` = `png/1024.png`; Android adaptive foreground = the mark on transparent at 1024 with
-  `backgroundColor` `#101014`.
+- **Expo:** run with `--expo` to also write `expo/`: `icon.png` (1024, opaque full-bleed plate; iOS masks it),
+  `adaptive-foreground.png` (mark only on transparent, for `android.adaptiveIcon.foregroundImage`),
+  `monochrome.png` (white mark, for `monochromeImage`), `splash-icon.png` (plated icon) and `favicon.png` (48).
 - **Windows desktop shortcuts:** `IconLocation` = an installed copy of `app.ico` outside any git checkout (for
   example `%LOCALAPPDATA%\SynthIcons\<project>.ico`), so branch switches cannot remove it.
 
