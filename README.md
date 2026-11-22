@@ -1,0 +1,19 @@
+# synth-brand
+
+The Synth family app icons: the shared visual system for the synthet tools and apps.
+
+- **`docs/ICON_FAMILY.md`**: the family rules (1024 canvas, `#101014` plate inset 64 with radius 184, silver glyph, transparent surround, hand-simplified 32 and 16 px masters, release-channel tints), the registry of fleet marks, and the wiring for each surface (web, Gradio/FastAPI, Electron, Expo, Windows shortcuts).
+- **`icons/projects/<project>/`**: each product's masters, `mark.svg`, `mark-32.svg` and `mark-16.svg`.
+- **`icons/templates/`** and **`icons/tokens.json`**: the plate, palette, sizes and the 1024/32/16 templates for new marks.
+- **`icons/render_icons.py`**: renders PNG sizes, `favicon.ico`, `app.ico`, `favicon.svg`, touch and manifest icons, and Expo assets from a project's masters.
+
+```
+uv run --with pillow python icons/render_icons.py --masters icons/projects/<project> --out <dir>
+uv run --with pillow python icons/render_icons.py --check <dir>
+```
+
+The renderer needs ImageMagick 7 (`magick`) with SVG support.
+
+This repo lists public products only. Private projects keep their marks in their own private repositories and render them with the same renderer and templates.
+
+History: extracted from [synthet/image-scoring-ui](https://github.com/synthet/image-scoring-ui) (`icons/` and `docs/ICON_FAMILY.md`) with its history, so that the fleet-wide icon system no longer lives in a photo-specific design package.
