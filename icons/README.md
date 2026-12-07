@@ -9,18 +9,22 @@ icons/
   templates/             mark-1024.svg, mark-32.svg, mark-16.svg (start a new mark here)
   projects/<app>/        mark.svg, mark-32.svg, mark-16.svg for each fleet app
   render_icons.py        masters -> PNG sizes, favicon.ico, app.ico, favicon.svg, touch/manifest icons
+  lint_icons.py          16 px checks: grid, blur share, look-alike pairs
 ```
 
 New mark:
 
 1. Copy the three templates into `icons/projects/<app>/` and rename `mark-1024.svg` to `mark.svg`.
 2. Replace the `glyph` paths: one idea inside x/y 224..800, legible in grayscale; simplify by hand for 32 and 16.
+   At 16 px snap every edge to the 64-unit grid (256..768 or 192..832; 224 and 800 are half pixels) and keep only
+   the element that tells the mark apart from its siblings.
 3. Render and verify (needs ImageMagick 7 `magick`):
 
    ```
    uv run --with pillow python icons/render_icons.py --masters icons/projects/<app> --out <output dir>
    ```
 
-4. Wire the outputs as described in `docs/ICON_FAMILY.md`.
+4. Check 16 px legibility: `uv run --with pillow python icons/lint_icons.py icons/projects/<app>`.
+5. Wire the outputs as described in `docs/ICON_FAMILY.md` (link `favicon.ico`, not `favicon.svg`).
 
 The agent skill that walks through this lives in `synthet-code-framework` (`.claude/skills/app-icons`).
