@@ -1,14 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-labelledby="title description">
   <title id="title">USB Switch — 16 px simplification</title>
-  <desc id="description">Two opposing arrows: input switching.</desc>
+  <desc id="description">Pixel-grid 16 px mark: only the distinguishing element, every edge on the 64-unit grid.</desc>
   <g id="foundation">
     <rect x="64" y="64" width="896" height="896" rx="184" fill="#101014"/>
   </g>
-  <g id="glyph" fill="#A9B7C6" fill-rule="evenodd">
-    <path d="M 224,320 L 608,320 L 608,448 L 224,448 Z"/>
-    <path d="M 608,224 L 800,384 L 608,544 Z"/>
-    <path d="M 416,576 L 800,576 L 800,704 L 416,704 Z"/>
-    <path d="M 416,480 L 224,640 L 416,800 Z"/>
+  <g id="glyph" fill="#A9B7C6">
+    <path d="M 640,192 H 704 V 256 H 640 Z M 640,256 H 768 V 320 H 640 Z M 192,320 H 832 V 384 H 192 Z M 192,384 H 832 V 448 H 192 Z M 320,448 H 448 V 512 H 320 Z M 640,448 H 768 V 512 H 640 Z M 256,512 H 384 V 576 H 256 Z M 640,512 H 704 V 576 H 640 Z M 192,576 H 832 V 640 H 192 Z M 192,640 H 832 V 704 H 192 Z M 256,704 H 384 V 768 H 256 Z M 320,768 H 384 V 832 H 320 Z"/>
   </g>
 </svg>

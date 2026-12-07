@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-labelledby="title description">
   <title id="title">Lightroom Settings — 16 px simplification</title>
-  <desc id="description">Five-point star: rating and culling.</desc>
+  <desc id="description">Pixel-grid 16 px mark: only the distinguishing element, every edge on the 64-unit grid.</desc>
   <g id="foundation">
     <rect x="64" y="64" width="896" height="896" rx="184" fill="#101014"/>
   </g>
-  <g id="glyph" fill="#A9B7C6" fill-rule="evenodd">
-    <path d="M 512,236 L 606,402.7 L 793.5,440.5 L 664,581.4 L 686,771.5 L 512,691.8 L 338,771.5 L 360,581.4 L 230.5,440.5 L 418,402.7 Z"/>
+  <g id="glyph" fill="#A9B7C6">
+    <path d="M 448,192 H 576 V 256 H 448 Z M 448,256 H 576 V 320 H 448 Z M 384,320 H 640 V 384 H 384 Z M 192,384 H 832 V 448 H 192 Z M 256,448 H 768 V 512 H 256 Z M 320,512 H 704 V 576 H 320 Z M 320,576 H 704 V 640 H 320 Z M 256,640 H 448 V 704 H 256 Z M 576,640 H 768 V 704 H 576 Z M 256,704 H 384 V 768 H 256 Z M 640,704 H 768 V 768 H 640 Z M 192,768 H 320 V 832 H 192 Z M 704,768 H 832 V 832 H 704 Z"/>
   </g>
 </svg>
