@@ -16,7 +16,7 @@ Synth forks of Zed and Warp (`synthet/zed` `assets/ICONS.md`, masters in
 | Safe box | mark inside x/y 224..800 |
 | Distinctness | every mark is recognisable in grayscale; colour is never the differentiator |
 | Variants | release channels share plate and mark; only the glyph tint differs (preview `#6897BB`, nightly `#9876AA`, dev `#CC7832`) |
-| Small sizes | hand-simplified `mark-32.svg` (bars >= 96 units, 32-unit grid) and `mark-16.svg` (bars >= 128 units, 64-unit grid) |
+| Small sizes | hand-simplified `mark-32.svg` (bars >= 96 units, 32-unit grid) and `mark-16.svg` (bars >= 128 units, 64-unit grid). At 16 px the safe-box edges 224 and 800 fall on half pixels (3.5 and 12.5 px), so 16 px edges sit on 256..768 or 192..832; at 16 px keep only the element that tells the mark apart |
 | Rendering | rasterise each size directly from the vector (never downscale from 1024) |
 | Third-party marks | never copy or imitate another product's logo; draw the project's own idea |
 
@@ -59,15 +59,16 @@ Sub-brands share a base shape and differ by an inner glyph (Driftara: the D).
 |---|---|
 | `app.ico` (16-128 BMP32 + 256 PNG) | Windows shortcuts, Electron `icon` on Windows, installers |
 | `favicon.ico` (16/32/48) | `<link rel="icon">`, Gradio `favicon_path`, FastAPI static favicon |
-| `favicon.svg` (32 px master) | `<link rel="icon" type="image/svg+xml">` |
+| `favicon.svg` (32 px master) | Optional, **not linked**: browsers prefer an SVG favicon and would scale the 32 px master into 16 px tabs instead of using the hand-tuned 16 px frame of `favicon.ico` |
 | `apple-touch-icon.png` (180) | `<link rel="apple-touch-icon">` |
 | `icon-192.png`, `icon-512.png` | web manifest `icons` |
 | `png/<size>.png` (16-1024) | Electron Linux/macOS icon sources, Expo `icon` (1024), README headers, About windows |
 
 Wiring by surface:
 
-- **Web / Vite / Electron renderer:** copy `favicon.ico`, `favicon.svg`, `apple-touch-icon.png` into the public folder
-  and reference them from `index.html`.
+- **Web / Vite / Electron renderer:** copy `favicon.ico` and `apple-touch-icon.png` into the public folder and link
+  `favicon.ico` from `index.html` (`<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">`). Don't link
+  `favicon.svg`: a linked SVG wins over the ICO, and tabs then show the 32 px master scaled down.
 - **Gradio / FastAPI:** pass `favicon_path` to `launch()` or serve `favicon.ico` from the static route.
 - **Electron main:** `new BrowserWindow({ icon })` with `app.ico` on Windows and `png/512.png` elsewhere; point the
   builder config (`win.icon`, `mac.icon`, `linux.icon`) at the same files.
@@ -81,3 +82,11 @@ Wiring by surface:
 
 `render_icons.py --check <out>` probes all four corners and edge midpoints of every PNG and ICO frame for the
 transparent surround, confirms the ICO frame sizes, and that sub-256 frames are BMP32 and the 256 frame is PNG.
+
+`lint_icons.py` checks the masters themselves for 16 px legibility: coordinates in `mark-16.svg` off the 64-unit
+grid, the share of blurred (partly covered) glyph pixels at 16 px, and pairs of marks whose 16 px renders are too
+similar. It only reports by default; `--strict` exits 1 when anything is flagged.
+
+```
+uv run --with pillow python icons/lint_icons.py [--strict] [--json report.json]
+```

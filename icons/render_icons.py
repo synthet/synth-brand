@@ -14,7 +14,8 @@ Usage::
 
 Outputs in ``--out``: ``png/<size>.png`` for every family size, ``favicon.ico`` (16/32/48, BMP32),
 ``app.ico`` (16-128 BMP32 + 256 PNG, the layout Windows shortcuts and Inno Setup expect), ``favicon.svg``
-(the 32 px master, so browsers scale a legible mark), ``apple-touch-icon.png`` (180) and
+(the 32 px master; optional and not linked from pages, because a linked SVG favicon overrides the ICO's
+16 px frame), ``apple-touch-icon.png`` (180) and
 ``icon-192.png`` / ``icon-512.png`` for a web manifest.
 
 Requires ImageMagick 7 (``magick``) with SVG support. Rasterises at each target size instead of downscaling
