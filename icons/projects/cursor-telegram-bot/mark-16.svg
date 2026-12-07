@@ -1,12 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-labelledby="title description">
   <title id="title">Cursor Bot — 16 px simplification</title>
-  <desc id="description">Chat bubble with a prompt: agent control over chat.</desc>
+  <desc id="description">Pixel-grid 16 px mark: only the distinguishing element, every edge on the 64-unit grid.</desc>
   <g id="foundation">
     <rect x="64" y="64" width="896" height="896" rx="184" fill="#101014"/>
   </g>
-  <g id="glyph" fill="#A9B7C6" fill-rule="evenodd">
-    <path d="M 336,224 H 688 A 112,112 0 0 1 800,336 V 544 A 112,112 0 0 1 688,656 H 336 A 112,112 0 0 1 224,544 V 336 A 112,112 0 0 1 336,224 Z M 336,336 L 448,336 L 576,440 L 448,544 L 336,544 L 464,440 Z M 608,480 L 704,480 L 704,544 L 608,544 Z"/>
-    <path d="M 320,620 L 320,800 L 512,620 Z"/>
+  <g id="glyph" fill="#A9B7C6">
+    <path d="M 192,256 H 320 V 320 H 192 Z M 192,320 H 384 V 384 H 192 Z M 256,384 H 448 V 448 H 256 Z M 320,448 H 512 V 512 H 320 Z M 320,512 H 512 V 576 H 320 Z M 256,576 H 448 V 640 H 256 Z M 192,640 H 384 V 704 H 192 Z M 448,640 H 832 V 704 H 448 Z M 192,704 H 320 V 768 H 192 Z M 448,704 H 832 V 768 H 448 Z"/>
   </g>
 </svg>
