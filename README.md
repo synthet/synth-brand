@@ -17,3 +17,7 @@ The renderer needs ImageMagick 7 (`magick`) with SVG support.
 This repo lists public products only. Private projects keep their marks in their own private repositories and render them with the same renderer and templates.
 
 History: extracted from [synthet/image-scoring-ui](https://github.com/synthet/image-scoring-ui) (`icons/` and `docs/ICON_FAMILY.md`) with its history, so that the fleet-wide icon system no longer lives in a photo-specific design package.
+
+## Licence
+
+The templates, tokens, renderer and docs are under CC BY 4.0. The project marks in `icons/projects/` are all rights reserved. See [LICENSE.md](LICENSE.md).
