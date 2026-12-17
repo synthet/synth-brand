@@ -6,7 +6,7 @@
     <rect x="64" y="64" width="896" height="896" rx="184" fill="#101014"/>
   </g>
   <g id="glyph" fill="#A9B7C6" fill-rule="evenodd">
-    <path d="M 224,272 L 800,272 L 512,480 Z"/>
-    <path d="M 224,400 L 512,608 L 800,400 L 800,752 L 224,752 Z"/>
+    <path d="M 192,256 L 832,256 L 512,512 Z"/>
+    <path d="M 192,384 L 512,640 L 832,384 L 832,768 L 192,768 Z"/>
   </g>
 </svg>
