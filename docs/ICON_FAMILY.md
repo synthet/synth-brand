@@ -16,6 +16,7 @@ Synth forks of Zed and Warp (`synthet/zed` `assets/ICONS.md`, masters in
 | Safe box | mark inside x/y 224..800 |
 | Distinctness | every mark is recognisable in grayscale; colour is never the differentiator |
 | Variants | release channels share plate and mark; only the glyph tint differs (preview `#6897BB`, nightly `#9876AA`, dev `#CC7832`) |
+| Front-end tint | a second front end of the same app (a terminal UI beside the GUI) uses the same plate and mark with the glyph in `#6A8759` (Darcula green, `frontend_tint` in `tokens.json`), so the two shortcuts differ by colour. The grayscale rule still holds: the mark itself is shared. Example: Synthet Commander's `scmd.exe` (`render_icons.py --tint #6A8759`) |
 | Small sizes | hand-simplified `mark-32.svg` (bars >= 96 units, 32-unit grid) and `mark-16.svg` (bars >= 128 units, 64-unit grid). At 16 px the safe-box edges 224 and 800 fall on half pixels (3.5 and 12.5 px), so 16 px edges sit on 256..768 or 192..832; at 16 px keep only the element that tells the mark apart |
 | Rendering | rasterise each size directly from the vector (never downscale from 1024) |
 | Third-party marks | never copy or imitate another product's logo; draw the project's own idea |
@@ -46,6 +47,9 @@ Synth forks of Zed and Warp (`synthet/zed` `assets/ICONS.md`, masters in
 | Code Framework | synthet-code-framework | curly braces | [`icons/projects/synthet-code-framework`](../icons/projects/synthet-code-framework) |
 | LLM Wiki | synthet-llm-wiki | open book | [`icons/projects/synthet-llm-wiki`](../icons/projects/synthet-llm-wiki) |
 | USB Switch | usb-switch | two opposing arrows | [`icons/projects/usb-switch`](../icons/projects/usb-switch) |
+| Synth Sync | synth-sync | two folded arrows forming an S, split by a diagonal break | [`icons/projects/synth-sync`](../icons/projects/synth-sync) |
+| Agent Flow | synth-agent-flow | ticket with notched sides and a forward arrow cut out | [`icons/projects/agent-flow`](../icons/projects/agent-flow) |
+| Synth Remote | synth-term-remote | phone with a terminal chevron cut out | [`icons/projects/synth-remote`](../icons/projects/synth-remote) |
 | WinGui MCP | win-gui-mcp | window with a pointer | [`icons/projects/win-gui-mcp`](../icons/projects/win-gui-mcp) |
 | Zed, Warp | synthet/zed, synthet/warp | labyrinth Z, two-panel mark | in those forks (reference implementation) |
 
