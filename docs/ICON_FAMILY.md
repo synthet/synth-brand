@@ -34,10 +34,10 @@ Synth forks of Zed and Warp (`synthet/zed` `assets/ICONS.md`, masters in
 | Design Tokens | image-scoring-ui | three stepped bars | [`icons/projects/design-tokens`](../icons/projects/design-tokens) |
 | Agent SDLC | agent-sdlc | three chevrons | [`icons/projects/agent-sdlc`](../icons/projects/agent-sdlc) |
 | BirdWeather Bot | birdweather-telegram-bot | chat bubble with a gull (bot sub-family) | [`icons/projects/birdweather-telegram-bot`](../icons/projects/birdweather-telegram-bot) |
-| Cursor Bot | cursor-telegram-bot | chat bubble with a `>_` prompt (bot sub-family) | [`icons/projects/cursor-telegram-bot`](../icons/projects/cursor-telegram-bot) |
+| Agent Remote | synth-agent-remote | chat bubble with a `>_` prompt (bot sub-family); at 16 px the bubble keeps the prompt cut out | [`icons/projects/cursor-telegram-bot`](../icons/projects/cursor-telegram-bot) |
 | Hetzner MCP | hetzner-mcp | two-unit server rack | [`icons/projects/hetzner-mcp`](../icons/projects/hetzner-mcp) |
 | Jev MCP | jev-mcp | bold J | [`icons/projects/jev-mcp`](../icons/projects/jev-mcp) |
-| Lightroom MCP | lightroom-mcp | three sliders with offset knobs | [`icons/projects/lightroom-mcp`](../icons/projects/lightroom-mcp) |
+| Lightroom Classic MCP | lightroom-classic-mcp | three sliders with offset knobs | [`icons/projects/lightroom-mcp`](../icons/projects/lightroom-mcp) |
 | Lightroom Settings | lightroom-settings | five-point star | [`icons/projects/lightroom-settings`](../icons/projects/lightroom-settings) |
 | NWN Modules | nwn-modules | crenellated tower with a door | [`icons/projects/nwn-modules`](../icons/projects/nwn-modules) |
 | Project Twelve | project-twelve | pickaxe | [`icons/projects/project-twelve`](../icons/projects/project-twelve) |
@@ -51,6 +51,11 @@ Synth forks of Zed and Warp (`synthet/zed` `assets/ICONS.md`, masters in
 | Agent Flow | synth-agent-flow | ticket with notched sides and a forward arrow cut out | [`icons/projects/agent-flow`](../icons/projects/agent-flow) |
 | Synth Remote | synth-term-remote | phone with a terminal chevron cut out | [`icons/projects/synth-remote`](../icons/projects/synth-remote) |
 | WinGui MCP | win-gui-mcp | window with a pointer | [`icons/projects/win-gui-mcp`](../icons/projects/win-gui-mcp) |
+| Agent SSH | synth-agent-ssh | key | [`icons/projects/synth-agent-ssh`](../icons/projects/synth-agent-ssh) |
+| Synth Home | synthet.github.io | house with a door | [`icons/projects/synth-home`](../icons/projects/synth-home) |
+| Everypixel MCP | everypixel-mcp | viewfinder corners around one pixel | [`icons/projects/everypixel-mcp`](../icons/projects/everypixel-mcp) |
+| Lightroom Desktop MCP | lightroom-mcp | cloud with a slider cut through it; cloud only at 16 px | [`icons/projects/lightroom-desktop-mcp`](../icons/projects/lightroom-desktop-mcp) |
+| JPG2DNG | jpg2dng | film frame with sprocket holes | [`icons/projects/jpg2dng`](../icons/projects/jpg2dng) |
 | Zed, Warp | synthet/zed, synthet/warp | labyrinth Z, two-panel mark | in those forks (reference implementation) |
 
 Sub-brands share a base shape and differ by an inner glyph (Driftara: the D).
