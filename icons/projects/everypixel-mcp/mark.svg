@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-labelledby="title description">
+  <title id="title">Everypixel MCP — app icon</title>
+  <desc id="description">Viewfinder corners around one pixel: media analysis.</desc>
+  <defs>
+    <linearGradient id="silver" x1="0" y1="0" x2="0.65" y2="1">
+      <stop stop-color="#F8FAFC"/>
+      <stop offset="0.45" stop-color="#C3CFDC"/>
+      <stop offset="1" stop-color="#A9B7C6"/>
+    </linearGradient>
+  </defs>
+  <g id="foundation">
+    <rect x="64" y="64" width="896" height="896" rx="184" fill="#101014"/>
+  </g>
+  <g id="glyph" fill="url(#silver)" fill-rule="evenodd">
+    <path d="M 224,224 H 448 V 320 H 320 V 448 H 224 Z M 576,224 H 800 V 448 H 704 V 320 H 576 Z M 224,576 H 320 V 704 H 448 V 800 H 224 Z M 704,576 H 800 V 800 H 576 V 704 H 704 Z M 416,416 H 608 V 608 H 416 Z"/>
+  </g>
+</svg>

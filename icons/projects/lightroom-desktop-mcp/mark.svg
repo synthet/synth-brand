@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-labelledby="title description">
+  <title id="title">Lightroom Desktop MCP — app icon</title>
+  <desc id="description">Cloud with a slider cut through it: cloud photo editing.</desc>
+  <defs>
+    <linearGradient id="silver" x1="0" y1="0" x2="0.65" y2="1">
+      <stop stop-color="#F8FAFC"/>
+      <stop offset="0.45" stop-color="#C3CFDC"/>
+      <stop offset="1" stop-color="#A9B7C6"/>
+    </linearGradient>
+  </defs>
+  <g id="foundation">
+    <rect x="64" y="64" width="896" height="896" rx="184" fill="#101014"/>
+  </g>
+  <g id="glyph" fill="url(#silver)" fill-rule="evenodd">
+    <path d="M 320,672 A 128,128 0 0 1 288,416 A 192,192 0 0 1 640,352 A 160,160 0 0 1 704,672 Z M 288,512 V 576 H 512 V 512 Z M 512,480 V 608 H 608 V 480 Z M 608,512 V 576 H 736 V 512 Z"/>
+  </g>
+</svg>

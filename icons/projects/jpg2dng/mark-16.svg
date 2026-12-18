@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-labelledby="title description">
+  <title id="title">JPG2DNG — 16 px simplification</title>
+  <desc id="description">Film frame with sprocket holes: a digital negative.</desc>
+  <g id="foundation">
+    <rect x="64" y="64" width="896" height="896" rx="184" fill="#101014"/>
+  </g>
+  <g id="glyph" fill="#A9B7C6" fill-rule="evenodd">
+    <path d="M 192,192 H 832 V 256 H 192 Z M 192,256 H 256 V 320 H 192 Z M 320,256 H 448 V 320 H 320 Z M 512,256 H 640 V 320 H 512 Z M 704,256 H 832 V 320 H 704 Z M 192,320 H 832 V 384 H 192 Z M 192,384 H 320 V 448 H 192 Z M 704,384 H 832 V 448 H 704 Z M 192,448 H 320 V 512 H 192 Z M 704,448 H 832 V 512 H 704 Z M 192,512 H 320 V 576 H 192 Z M 704,512 H 832 V 576 H 704 Z M 192,576 H 320 V 640 H 192 Z M 704,576 H 832 V 640 H 704 Z M 192,640 H 832 V 704 H 192 Z M 192,704 H 256 V 768 H 192 Z M 320,704 H 448 V 768 H 320 Z M 512,704 H 640 V 768 H 512 Z M 704,704 H 832 V 768 H 704 Z M 192,768 H 832 V 832 H 192 Z"/>
+  </g>
+</svg>
