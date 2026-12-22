@@ -8,7 +8,8 @@ icons/
   tokens.json            plate, silver, tints, sizes
   templates/             mark-1024.svg, mark-32.svg, mark-16.svg (start a new mark here)
   projects/<app>/        mark.svg, mark-32.svg, mark-16.svg for each fleet app
-  render_icons.py        masters -> PNG sizes, favicon.ico, app.ico, favicon.svg, touch/manifest icons
+  render_icons.py        masters -> PNG sizes, favicon.ico, app.ico, favicon.svg, touch/manifest icons;
+                         --macos adds an .icns and PNGs on Apple's smaller tile
   lint_icons.py          16 px checks: grid, blur share, look-alike pairs
 ```
 
