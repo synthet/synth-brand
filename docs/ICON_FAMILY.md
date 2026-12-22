@@ -11,6 +11,7 @@ Synth forks of Zed and Warp (`synthet/zed` `assets/ICONS.md`, masters in
 |---|---|
 | Canvas | 1024 x 1024 vector master |
 | Plate | flat `#101014` rounded square: x/y 64, size 896, radius 184. No gradient, rim, bevel or shadow |
+| macOS plate | macOS app icons use Apple's grid: x/y 100, size 824, radius 185, with the mark scaled by 824/896 around the centre. At 32 px the plate is x/y 96, size 832, radius 187 (whole pixels) and the mark is not scaled. The masters keep the family plate; `render_icons.py --macos` makes the change |
 | Surround | transparent outside the plate at every size (no black frame on the Windows desktop) |
 | Mark | one idea in silver: gradient `#F8FAFC` to `#C3CFDC` to `#A9B7C6` (x2 0.65, y2 1) on the master, flat `#A9B7C6` on small masters |
 | Safe box | mark inside x/y 224..800 |
@@ -71,7 +72,8 @@ Sub-brands share a base shape and differ by an inner glyph (Driftara: the D).
 | `favicon.svg` (32 px master) | Optional, **not linked**: browsers prefer an SVG favicon and would scale the 32 px master into 16 px tabs instead of using the hand-tuned 16 px frame of `favicon.ico` |
 | `apple-touch-icon.png` (180) | `<link rel="apple-touch-icon">` |
 | `icon-192.png`, `icon-512.png` | web manifest `icons` |
-| `png/<size>.png` (16-1024) | Electron Linux/macOS icon sources, Expo `icon` (1024), README headers, About windows |
+| `macos/app.icns`, `macos/512.png`, `macos/1024.png` (with `--macos`) | macOS app bundles. The family tile looks larger than its neighbours in the Dock, so don't use `png/` for these |
+| `png/<size>.png` (16-1024) | Electron Linux icon sources, Expo `icon` (1024), README headers, About windows |
 
 Wiring by surface:
 
@@ -79,8 +81,10 @@ Wiring by surface:
   `favicon.ico` from `index.html` (`<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">`). Don't link
   `favicon.svg`: a linked SVG wins over the ICO, and tabs then show the 32 px master scaled down.
 - **Gradio / FastAPI:** pass `favicon_path` to `launch()` or serve `favicon.ico` from the static route.
-- **Electron main:** `new BrowserWindow({ icon })` with `app.ico` on Windows and `png/512.png` elsewhere; point the
-  builder config (`win.icon`, `mac.icon`, `linux.icon`) at the same files.
+- **Electron main:** `new BrowserWindow({ icon })` with `app.ico` on Windows and `png/512.png` on Linux; point the
+  builder config (`win.icon`, `linux.icon`) at the same files, and `mac.icon` at `macos/app.icns`.
+- **macOS app bundles:** run with `--macos`. Copy `macos/app.icns` into the bundle, or give `cargo bundle` the two
+  PNGs. The `.icns` has no 16 px frame, because the 16 px mark has no room on the smaller tile; macOS scales one down.
 - **Expo:** run with `--expo` to also write `expo/`: `icon.png` (1024, opaque full-bleed plate; iOS masks it),
   `adaptive-foreground.png` (mark only on transparent, for `android.adaptiveIcon.foregroundImage`),
   `monochrome.png` (white mark, for `monochromeImage`), `splash-icon.png` (plated icon) and `favicon.png` (48).
@@ -90,7 +94,8 @@ Wiring by surface:
 ## Checks
 
 `render_icons.py --check <out>` probes all four corners and edge midpoints of every PNG and ICO frame for the
-transparent surround, confirms the ICO frame sizes, and that sub-256 frames are BMP32 and the 256 frame is PNG.
+transparent surround, confirms the ICO frame sizes, and that sub-256 frames are BMP32 and the 256 frame is PNG. When the output has a
+`macos/` folder, it also checks the `.icns` sizes and that every frame uses the macOS tile, not the family one.
 
 `lint_icons.py` checks the masters themselves for 16 px legibility: coordinates in `mark-16.svg` off the 64-unit
 grid, the share of blurred (partly covered) glyph pixels at 16 px, and pairs of marks whose 16 px renders are too
