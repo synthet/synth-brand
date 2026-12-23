@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-labelledby="title description">
   <title id="title">Synth Video Gallery — 32 px simplification</title>
-  <desc id="description">Flat silver on the 32 px grid: 96-unit frame and a play triangle 2 px clear of it.</desc>
+  <desc id="description">Flat silver on the 32 px grid: 96-unit frame with a play triangle, at least 3 px clear of it.</desc>
   <g id="foundation">
     <rect x="64" y="64" width="896" height="896" rx="184" fill="#101014"/>
   </g>

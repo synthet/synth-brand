@@ -29,7 +29,7 @@ Synth forks of Zed and Warp (`synthet/zed` `assets/ICONS.md`, masters in
 | Synth Photo | synth-photo (image-scoring hub) | six-blade aperture; a four-blade iris at 16 px | [`icons/projects/vexlum-scoring`](../icons/projects/vexlum-scoring) |
 | Synth Photo Engine | synth-photo-engine (was image-scoring-pipeline) | eight-tooth gear with a round hole | [`icons/projects/synth-photo-engine`](../icons/projects/synth-photo-engine) |
 | Synth Photo Gallery | synth-photo-gallery (was image-scoring-gallery) | masonry photo grid: one tall tile beside two square tiles | [`icons/projects/driftara-gallery`](../icons/projects/driftara-gallery) |
-| Synth Video Gallery | video-gallery | video frame with a play triangle; the triangle alone at 16 px | [`icons/projects/driftara-video`](../icons/projects/driftara-video) |
+| Synth Video Gallery | synth-video-gallery (was video-gallery) | video frame with a play triangle; the triangle alone at 16 px | [`icons/projects/driftara-video`](../icons/projects/driftara-video) |
 | AI Quotas | ai-quotas | 270° gauge ring with a centre dot | [`icons/projects/ai-quotas`](../icons/projects/ai-quotas) |
 | Vexlum Mobile | image-scoring-mobile | label tag with a punched hole | [`icons/projects/vexlum-mobile`](../icons/projects/vexlum-mobile) |
 | Eye Quality Model | image-scoring-model | almond eye with a pupil | [`icons/projects/eye-quality-model`](../icons/projects/eye-quality-model) |
