@@ -11,6 +11,7 @@ icons/
   render_icons.py        masters -> PNG sizes, favicon.ico, app.ico, favicon.svg, touch/manifest icons;
                          --macos adds an .icns and PNGs on Apple's smaller tile
   lint_icons.py          16 px checks: grid, blur share, look-alike pairs
+  contact_sheet.py       every mark at 16 px in grayscale on one sheet (design review images)
 ```
 
 New mark:

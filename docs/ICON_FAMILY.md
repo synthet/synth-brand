@@ -26,9 +26,10 @@ Synth forks of Zed and Warp (`synthet/zed` `assets/ICONS.md`, masters in
 
 | App | Project | Mark | Masters |
 |---|---|---|---|
-| Vexlum Scoring | image-scoring hub and pipeline | bold V | [`icons/projects/vexlum-scoring`](../icons/projects/vexlum-scoring) |
-| Driftara Gallery | image-scoring-gallery | Driftara D with a 2x2 photo grid | [`icons/projects/driftara-gallery`](../icons/projects/driftara-gallery) |
-| Driftara Video | video-gallery | Driftara D with a play mark | [`icons/projects/driftara-video`](../icons/projects/driftara-video) |
+| Synth Photo | synth-photo (image-scoring hub) | six-blade aperture; a four-blade iris at 16 px | [`icons/projects/vexlum-scoring`](../icons/projects/vexlum-scoring) |
+| Synth Photo Engine | synth-photo-engine (was image-scoring-pipeline) | eight-tooth gear with a round hole | [`icons/projects/synth-photo-engine`](../icons/projects/synth-photo-engine) |
+| Synth Photo Gallery | synth-photo-gallery (was image-scoring-gallery) | masonry photo grid: one tall tile beside two square tiles | [`icons/projects/driftara-gallery`](../icons/projects/driftara-gallery) |
+| Synth Video Gallery | synth-video-gallery (was video-gallery) | video frame with a play triangle; the triangle alone at 16 px | [`icons/projects/driftara-video`](../icons/projects/driftara-video) |
 | AI Quotas | ai-quotas | 270° gauge ring with a centre dot | [`icons/projects/ai-quotas`](../icons/projects/ai-quotas) |
 | Vexlum Mobile | image-scoring-mobile | label tag with a punched hole | [`icons/projects/vexlum-mobile`](../icons/projects/vexlum-mobile) |
 | Eye Quality Model | image-scoring-model | almond eye with a pupil | [`icons/projects/eye-quality-model`](../icons/projects/eye-quality-model) |
@@ -59,7 +60,9 @@ Synth forks of Zed and Warp (`synthet/zed` `assets/ICONS.md`, masters in
 | JPG2DNG | jpg2dng | film frame with sprocket holes | [`icons/projects/jpg2dng`](../icons/projects/jpg2dng) |
 | Zed, Warp | synthet/zed, synthet/warp | labyrinth Z, two-panel mark | in those forks (reference implementation) |
 
-Sub-brands share a base shape and differ by an inner glyph (Driftara: the D).
+Sub-brands share a base shape and differ by an inner glyph. The photo products no longer use letter monograms (the Vexlum V and the Driftara D were retired in vault-ygxh1); their folders keep the old names so that paths in other repos still resolve.
+
+`icons/contact_sheet.py` renders every mark at 16 px in grayscale on one sheet for design review (`--extra` adds marks kept in other repos, such as Synth Code and Synth Term).
 
 ## Outputs and where they go
 
