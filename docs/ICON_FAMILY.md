@@ -59,6 +59,8 @@ Synth forks of Zed and Warp (`synthet/zed` `assets/ICONS.md`, masters in
 | Everypixel MCP | everypixel-mcp | viewfinder corners around one pixel | [`icons/projects/everypixel-mcp`](../icons/projects/everypixel-mcp) |
 | Lightroom Desktop MCP | lightroom-mcp | cloud with a slider cut through it; cloud only at 16 px | [`icons/projects/lightroom-desktop-mcp`](../icons/projects/lightroom-desktop-mcp) |
 | JPG2DNG | jpg2dng | film frame with sprocket holes | [`icons/projects/jpg2dng`](../icons/projects/jpg2dng) |
+| Olden Era Templates | heroes-olden-era-templates | folded map of three panels | [`icons/projects/heroes-olden-era-templates`](../icons/projects/heroes-olden-era-templates) |
+| Synth Brand | synth-brand | pen nib with a collar and a slit | [`icons/projects/synth-brand`](../icons/projects/synth-brand) |
 | Zed, Warp | synthet/zed, synthet/warp | labyrinth Z, two-panel mark | in those forks (reference implementation) |
 
 Sub-brands share a base shape and differ by an inner glyph. The photo products no longer use letter monograms (the Vexlum V and the Driftara D were retired in vault-ygxh1); their folders keep the old names so that paths in other repos still resolve.
