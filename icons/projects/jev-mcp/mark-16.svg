@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-labelledby="title description">
   <title id="title">Jev MCP — 16 px simplification</title>
-  <desc id="description">Bold J: typed Jev judgments.</desc>
+  <desc id="description">Pixel-grid 16 px mark, every edge on the 64-unit grid: balance scales; the strings are 1 px, everything else 2 px or more.</desc>
   <g id="foundation">
     <rect x="64" y="64" width="896" height="896" rx="184" fill="#101014"/>
   </g>
   <g id="glyph" fill="#A9B7C6" fill-rule="evenodd">
-    <path d="M 384,192 H 704 V 640 A 192,192 0 0 1 320,640 H 448 A 64,64 0 0 0 576,640 V 320 H 384 Z"/>
+    <path d="M 448,192 H 576 V 256 H 832 V 320 H 768 V 448 H 832 V 576 H 640 V 448 H 704 V 320 H 576 V 704 H 704 V 832 H 320 V 704 H 448 V 320 H 320 V 448 H 384 V 576 H 192 V 448 H 256 V 320 H 192 V 256 H 448 Z"/>
   </g>
 </svg>

@@ -10,7 +10,7 @@ icons/
   projects/<app>/        mark.svg, mark-32.svg, mark-16.svg for each fleet app
   render_icons.py        masters -> PNG sizes, favicon.ico, app.ico, favicon.svg, touch/manifest icons;
                          --macos adds an .icns and PNGs on Apple's smaller tile
-  lint_icons.py          16 px checks: grid, blur share, look-alike pairs
+  lint_icons.py          grid and blur at 16 px, look-alike pairs at 16, 24 and 32 px
   contact_sheet.py       every mark at 16 px in grayscale on one sheet (design review images)
 ```
 

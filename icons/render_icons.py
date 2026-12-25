@@ -4,7 +4,8 @@ Generalised from synthet/zed ``script/apply_branding_icons.py`` (the renderer be
 icons). A project keeps its masters in one folder:
 
 - ``mark.svg``     1024 master: the family plate plus the project's silver mark (start from templates/mark-1024.svg)
-- ``mark-32.svg``  optional hand-simplified master used at 24-32 px (templates/mark-32.svg)
+- ``mark-32.svg``  optional hand-simplified master used at 24 and 32 px (templates/mark-32.svg); the 24 px frame
+                  shows it pixel for pixel with a tighter margin
 - ``mark-16.svg``  optional hand-simplified master used at 16 px (templates/mark-16.svg)
 
 Usage::
@@ -56,6 +57,19 @@ def source_for(masters: Path, size: int) -> Path:
     return masters / "mark.svg"
 
 
+def frame_24(markup: str) -> str:
+    """Show the 32 px master pixel for pixel in a 24 px frame.
+
+    Scaled to 24 px, the 32-unit grid and the plate edge fall between pixels and everything blurs. The master's
+    18 px glyph fits a 24 px frame unscaled, so only the view and the plate change. A mark with its own plate is scaled."""
+    if markup.count(PLATE_RECT) != 1 or markup.count(VIEW_BOX) != 1:
+        return markup
+    view, plate = TOKENS["frame_24"]["view"], TOKENS["frame_24"]["plate"]
+    markup = markup.replace(VIEW_BOX, f'viewBox="{view[0]} {view[1]} {view[2]} {view[3]}"')
+    return markup.replace(PLATE_RECT, f'<rect x="{plate["inset"]}" y="{plate["inset"]}" width="{plate["size"]}" '
+                                      f'height="{plate["size"]}" rx="{plate["radius"]}"')
+
+
 def render_svg(source: Path, size: int, tint: str | None = None) -> Image.Image:
     magick = shutil.which("magick")
     if magick is None:
@@ -63,6 +77,8 @@ def render_svg(source: Path, size: int, tint: str | None = None) -> Image.Image:
     markup = source.read_text(encoding="utf-8")
     if tint:
         markup = markup.replace(SILVER_FILL, f'fill="{tint}"').replace(FLAT_FILL, f'fill="{tint}"')
+    if size == 24:
+        markup = frame_24(markup)
     markup = markup.replace('width="1024" height="1024"', f'width="{size}" height="{size}"', 1)
     with tempfile.TemporaryDirectory(prefix="synth-icon-") as temporary:
         staged = Path(temporary) / source.name
@@ -193,6 +209,7 @@ def render(masters: Path, out: Path, tint: str | None) -> list[Path]:
 
 
 PLATE_RECT = '<rect x="64" y="64" width="896" height="896" rx="184"'
+VIEW_BOX = 'viewBox="0 0 1024 1024"'
 FULL_BLEED_RECT = '<rect x="0" y="0" width="1024" height="1024" rx="0"'
 GLYPH_GROUP = '<g id="glyph"'
 

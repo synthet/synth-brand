@@ -1,12 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-labelledby="title description">
   <title id="title">Agent Mailbox — 16 px simplification</title>
-  <desc id="description">Envelope: encrypted agent messaging.</desc>
+  <desc id="description">Pixel-grid 16 px mark, every edge on the 64-unit grid: an envelope; the flap is a 1 px line.</desc>
   <g id="foundation">
     <rect x="64" y="64" width="896" height="896" rx="184" fill="#101014"/>
   </g>
   <g id="glyph" fill="#A9B7C6" fill-rule="evenodd">
-    <path d="M 192,256 L 832,256 L 512,512 Z"/>
-    <path d="M 192,384 L 512,640 L 832,384 L 832,768 L 192,768 Z"/>
+    <path d="M 256,256 H 768 V 320 H 704 V 384 H 640 V 448 H 576 V 512 H 448 V 448 H 384 V 384 H 320 V 320 H 256 Z M 192,320 H 256 V 384 H 320 V 448 H 384 V 512 H 448 V 576 H 576 V 512 H 640 V 448 H 704 V 384 H 768 V 320 H 832 V 768 H 192 Z"/>
   </g>
 </svg>

@@ -1,13 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-labelledby="title description">
   <title id="title">Agent Swarm — 16 px simplification</title>
-  <desc id="description">Three linked nodes: majority judgments across harnesses.</desc>
+  <desc id="description">Pixel-grid 16 px mark, every edge on the 64-unit grid: three linked nodes.</desc>
   <g id="foundation">
     <rect x="64" y="64" width="896" height="896" rx="184" fill="#101014"/>
   </g>
   <g id="glyph" fill="#A9B7C6" fill-rule="evenodd">
-    <path d="M 384,320 A 128,128 0 1 1 640,320 A 128,128 0 1 1 384,320 Z"/>
-    <path d="M 192,704 A 128,128 0 1 1 448,704 A 128,128 0 1 1 192,704 Z"/>
-    <path d="M 576,704 A 128,128 0 1 1 832,704 A 128,128 0 1 1 576,704 Z"/>
+    <path d="M 448,192 H 576 V 256 H 640 V 384 H 576 V 448 H 448 V 384 H 384 V 256 H 448 Z M 384,448 H 448 V 512 H 384 Z M 576,448 H 640 V 512 H 576 Z M 320,512 H 384 V 640 H 448 V 768 H 384 V 832 H 256 V 768 H 192 V 640 H 256 V 576 H 320 Z M 640,512 H 704 V 576 H 768 V 640 H 832 V 768 H 768 V 832 H 640 V 768 H 576 V 640 H 640 Z"/>
   </g>
 </svg>
