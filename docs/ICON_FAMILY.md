@@ -37,7 +37,7 @@ Synth forks of Zed and Warp (`synthet/zed` `assets/ICONS.md`, masters in
 | Synth Photo Design | synth-photo-design (was image-scoring-ui) | three stepped bars | [`icons/projects/design-tokens`](../icons/projects/design-tokens) |
 | Agent SDLC | agent-sdlc | three chevrons; two at 16 px | [`icons/projects/agent-sdlc`](../icons/projects/agent-sdlc) |
 | BirdWeather Bot | birdweather-telegram-bot | chat bubble with a gull cut out (bot sub-family); the bubble alone at 16 px | [`icons/projects/birdweather-telegram-bot`](../icons/projects/birdweather-telegram-bot) |
-| Agent Remote | synth-agent-remote | chat bubble with a `>_` prompt (bot sub-family); at 16 px the bubble keeps the prompt cut out | [`icons/projects/cursor-telegram-bot`](../icons/projects/cursor-telegram-bot) |
+| Synth Agent Remote | synth-agent-remote (was cursor-telegram-bot) | chat bubble with a `>_` prompt (bot sub-family); at 16 px the bubble keeps the prompt cut out | [`icons/projects/cursor-telegram-bot`](../icons/projects/cursor-telegram-bot) |
 | Hetzner MCP | hetzner-mcp | two-unit server rack | [`icons/projects/hetzner-mcp`](../icons/projects/hetzner-mcp) |
 | Jev MCP | jev-mcp | balance scales: Jev weighs the evidence and returns a judgment | [`icons/projects/jev-mcp`](../icons/projects/jev-mcp) |
 | Lightroom Classic MCP | lightroom-classic-mcp | three sliders with offset knobs | [`icons/projects/lightroom-mcp`](../icons/projects/lightroom-mcp) |
@@ -47,23 +47,25 @@ Synth forks of Zed and Warp (`synthet/zed` `assets/ICONS.md`, masters in
 | Sharp Image Scoring | sharp-image-scoring | photo frame with a peak | [`icons/projects/sharp-image-scoring`](../icons/projects/sharp-image-scoring) |
 | Synth Agent Mail | synth-agent-mail (was synthet-agent-mailbox) | envelope | [`icons/projects/synthet-agent-mailbox`](../icons/projects/synthet-agent-mailbox) |
 | Synth Agent Swarm | synth-agent-swarm (was synthet-agent-swarm) | three linked nodes | [`icons/projects/synthet-agent-swarm`](../icons/projects/synthet-agent-swarm) |
-| Code Framework | synthet-code-framework | curly braces | [`icons/projects/synthet-code-framework`](../icons/projects/synthet-code-framework) |
+| Synth Agent Framework | synth-agent-framework (was synthet-code-framework) | curly braces | [`icons/projects/synthet-code-framework`](../icons/projects/synthet-code-framework) |
 | Synth Agent Wiki | synth-agent-wiki (was llm-wiki) | open book | [`icons/projects/synthet-llm-wiki`](../icons/projects/synthet-llm-wiki) |
 | USB Switch | usb-switch | two opposing arrows | [`icons/projects/usb-switch`](../icons/projects/usb-switch) |
 | Synth Sync | synth-sync | two folded arrows forming an S, split by a diagonal break | [`icons/projects/synth-sync`](../icons/projects/synth-sync) |
-| Agent Flow | synth-agent-flow | ticket with notched sides and a forward arrow cut out | [`icons/projects/agent-flow`](../icons/projects/agent-flow) |
-| Synth Remote | synth-term-remote | phone with a terminal chevron cut out | [`icons/projects/synth-remote`](../icons/projects/synth-remote) |
+| Synth Agent Flow | synth-agent-flow | ticket with notched sides and a forward arrow cut out | [`icons/projects/agent-flow`](../icons/projects/agent-flow) |
+| Synth Term Remote | synth-term-remote | phone with a terminal chevron cut out | [`icons/projects/synth-remote`](../icons/projects/synth-remote) |
 | WinGui MCP | win-gui-mcp | window with a pointer | [`icons/projects/win-gui-mcp`](../icons/projects/win-gui-mcp) |
-| Agent SSH | synth-agent-ssh | key | [`icons/projects/synth-agent-ssh`](../icons/projects/synth-agent-ssh) |
+| Synth Agent SSH | synth-agent-ssh | key | [`icons/projects/synth-agent-ssh`](../icons/projects/synth-agent-ssh) |
 | Synth Home | synthet.github.io | house with a door | [`icons/projects/synth-home`](../icons/projects/synth-home) |
 | Everypixel MCP | everypixel-mcp | viewfinder corners around one pixel | [`icons/projects/everypixel-mcp`](../icons/projects/everypixel-mcp) |
 | Lightroom Desktop MCP | lightroom-mcp | cloud with a slider cut through it; cloud only at 16 px | [`icons/projects/lightroom-desktop-mcp`](../icons/projects/lightroom-desktop-mcp) |
 | JPG2DNG | jpg2dng | film frame with sprocket holes | [`icons/projects/jpg2dng`](../icons/projects/jpg2dng) |
 | Olden Era Templates | heroes-olden-era-templates | folded map of three panels | [`icons/projects/heroes-olden-era-templates`](../icons/projects/heroes-olden-era-templates) |
 | Synth Brand | synth-brand | pen nib with a collar and a slit | [`icons/projects/synth-brand`](../icons/projects/synth-brand) |
-| Zed, Warp | synthet/zed, synthet/warp | labyrinth Z, two-panel mark | in those forks (reference implementation) |
+| Synth Code | synth-code (fork of Zed) | window frame with a `</>` code sign | in that repository (reference implementation) |
+| Synth Term | synth-term (fork of Warp) | window frame with a `>_` prompt | in that repository (reference implementation) |
+| Synth Mux | herdr-app (fork of Herdr) | three strands joining into one | in that repository |
 
-Sub-brands share a base shape and differ by an inner glyph (the bots: BirdWeather Bot and Agent Remote). The photo products no longer use letter monograms (the Vexlum V and the Driftara D were retired in vault-ygxh1); their folders keep the old names so that paths in other repos still resolve.
+Sub-brands share a base shape and differ by an inner glyph (the bots: BirdWeather Bot and Synth Agent Remote). The photo products no longer use letter monograms (the Vexlum V and the Driftara D were retired in vault-ygxh1); their folders keep the old names so that paths in other repos still resolve.
 
 `icons/contact_sheet.py` renders every mark at 16 px in grayscale on one sheet for design review (`--extra` adds marks kept in other repos, such as Synth Code and Synth Term).
 
@@ -96,6 +98,31 @@ Wiring by surface:
   `monochrome.png` (white mark, for `monochromeImage`), `splash-icon.png` (plated icon) and `favicon.png` (48).
 - **Windows desktop shortcuts:** `IconLocation` = an installed copy of `app.ico` outside any git checkout (for
   example `%LOCALAPPDATA%\SynthIcons\<project>.ico`), so branch switches cannot remove it.
+
+## README header
+
+Every public repository with a mark starts its README the same way: the icon, the product name, one sentence.
+
+```markdown
+<img src="assets/icon-256.png" width="96" height="96" alt="Synth Brand icon">
+
+# Synth Brand
+
+The Synth family app icons: the shared visual system for the synthet tools and apps.
+```
+
+- **Icon:** the 256 px PNG of the project, shown at 96 x 96. Use a file in the same repository with a relative path, so
+  that the picture and the code change together. The usual place is `assets/icon-256.png`; a repository that already
+  keeps its rendered files elsewhere uses that file and gets no second copy. Without a 256 px PNG of the current mark,
+  render one from the masters to `assets/icon-256.png`; a fork may use a larger PNG or an SVG of its own mark instead.
+- **Alt text:** the product name and the word "icon".
+- **Title:** the product name from the *Fleet marks* table. A package or command name goes into the text below, not
+  into the title. An app may show a shorter name in its own window, such as "Agent Flow".
+- **Sentence:** what the product does, with the same meaning as the GitHub description. Badges, warnings and pictures
+  come after it.
+- **Forks** use their own mark and name, never the upstream logo, and name the upstream project right after the sentence,
+  before any badge or warning.
+- **Exempt:** `synthet.github.io`, whose README is not a product page, and archived repositories.
 
 ## Checks
 
