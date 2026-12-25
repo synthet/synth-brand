@@ -61,8 +61,8 @@ Synth forks of Zed and Warp (`synthet/zed` `assets/ICONS.md`, masters in
 | JPG2DNG | jpg2dng | film frame with sprocket holes | [`icons/projects/jpg2dng`](../icons/projects/jpg2dng) |
 | Olden Era Templates | heroes-olden-era-templates | folded map of three panels | [`icons/projects/heroes-olden-era-templates`](../icons/projects/heroes-olden-era-templates) |
 | Synth Brand | synth-brand | pen nib with a collar and a slit | [`icons/projects/synth-brand`](../icons/projects/synth-brand) |
-| Synth Code | synth-code (fork of Zed) | labyrinth Z | in that repository (reference implementation) |
-| Synth Term | synth-term (fork of Warp) | two-panel mark | in that repository (reference implementation) |
+| Synth Code | synth-code (fork of Zed) | window frame with a `</>` code sign | in that repository (reference implementation) |
+| Synth Term | synth-term (fork of Warp) | window frame with a `>_` prompt | in that repository (reference implementation) |
 | Synth Mux | herdr-app (fork of Herdr) | three strands joining into one | in that repository |
 
 Sub-brands share a base shape and differ by an inner glyph (the bots: BirdWeather Bot and Synth Agent Remote). The photo products no longer use letter monograms (the Vexlum V and the Driftara D were retired in vault-ygxh1); their folders keep the old names so that paths in other repos still resolve.
