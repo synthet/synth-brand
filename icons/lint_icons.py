@@ -54,14 +54,14 @@ BOUNDS_32 = (192, 832)
 # Accepted as they ship. Remove a name when its mark is redrawn; a new mark must not be added here to pass the lint.
 BOUNDS_32_EXCEPTIONS = {
     "lightroom-desktop-mcp": "the cloud is 175..835 wide",
-    "win-gui-mcp": "the pointer ends at x 848, y 864",
+    "win-gui-mcp": "the dark edge around the pointer reaches x 848, y 864",
 }
 GRID_32_EXCEPTIONS = {
     "nwn-modules": "battlements and tower sides on an 8-unit grid",
     "synth-agent-ssh": "the key shaft is x 464..560",
     "synthet-code-framework": "brace stems",
     "vexlum-scoring": "aperture blade edges",
-    "win-gui-mcp": "the right edge of the pointer is x 848",
+    "win-gui-mcp": "the dark edge around the pointer ends at x 848",
 }
 NUM = r"-?\d+(?:\.\d+)?"
 

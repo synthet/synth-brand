@@ -31,10 +31,10 @@ Synth forks of Zed and Warp (`synthet/zed` `assets/ICONS.md`, masters in
 | Synth Photo Engine | synth-photo-engine (was image-scoring-pipeline) | eight-tooth gear with a round hole | [`icons/projects/synth-photo-engine`](../icons/projects/synth-photo-engine) |
 | Synth Photo Gallery | synth-photo-gallery (was image-scoring-gallery) | masonry photo grid: one tall tile beside two square tiles | [`icons/projects/driftara-gallery`](../icons/projects/driftara-gallery) |
 | Synth Video Gallery | synth-video-gallery (was video-gallery) | video frame with a play triangle; the triangle alone at 16 px | [`icons/projects/driftara-video`](../icons/projects/driftara-video) |
-| AI Quotas | ai-quotas | 270° gauge ring with a centre dot | [`icons/projects/ai-quotas`](../icons/projects/ai-quotas) |
-| Vexlum Mobile | image-scoring-mobile | label tag with a punched hole | [`icons/projects/vexlum-mobile`](../icons/projects/vexlum-mobile) |
-| Eye Quality Model | image-scoring-model | almond eye with a pupil | [`icons/projects/eye-quality-model`](../icons/projects/eye-quality-model) |
-| Design Tokens | image-scoring-ui | three stepped bars | [`icons/projects/design-tokens`](../icons/projects/design-tokens) |
+| Synth Agent Quotas | synth-agent-quotas (was ai-quotas) | 270° gauge ring with a centre dot | [`icons/projects/ai-quotas`](../icons/projects/ai-quotas) |
+| Synth Photo Labeler | synth-photo-labeler (was image-scoring-mobile) | label tag with a punched hole | [`icons/projects/vexlum-mobile`](../icons/projects/vexlum-mobile) |
+| Synth Photo Vision | synth-photo-vision (was image-scoring-model) | almond eye with a pupil | [`icons/projects/eye-quality-model`](../icons/projects/eye-quality-model) |
+| Synth Photo Design | synth-photo-design (was image-scoring-ui) | three stepped bars | [`icons/projects/design-tokens`](../icons/projects/design-tokens) |
 | Agent SDLC | agent-sdlc | three chevrons; two at 16 px | [`icons/projects/agent-sdlc`](../icons/projects/agent-sdlc) |
 | BirdWeather Bot | birdweather-telegram-bot | chat bubble with a gull cut out (bot sub-family); the bubble alone at 16 px | [`icons/projects/birdweather-telegram-bot`](../icons/projects/birdweather-telegram-bot) |
 | Agent Remote | synth-agent-remote | chat bubble with a `>_` prompt (bot sub-family); at 16 px the bubble keeps the prompt cut out | [`icons/projects/cursor-telegram-bot`](../icons/projects/cursor-telegram-bot) |
@@ -45,10 +45,10 @@ Synth forks of Zed and Warp (`synthet/zed` `assets/ICONS.md`, masters in
 | NWN Modules | nwn-modules | crenellated tower with a door | [`icons/projects/nwn-modules`](../icons/projects/nwn-modules) |
 | Project Twelve | project-twelve | pickaxe | [`icons/projects/project-twelve`](../icons/projects/project-twelve) |
 | Sharp Image Scoring | sharp-image-scoring | photo frame with a peak | [`icons/projects/sharp-image-scoring`](../icons/projects/sharp-image-scoring) |
-| Agent Mailbox | synthet-agent-mailbox | envelope | [`icons/projects/synthet-agent-mailbox`](../icons/projects/synthet-agent-mailbox) |
-| Agent Swarm | synthet-agent-swarm | three linked nodes | [`icons/projects/synthet-agent-swarm`](../icons/projects/synthet-agent-swarm) |
+| Synth Agent Mail | synth-agent-mail (was synthet-agent-mailbox) | envelope | [`icons/projects/synthet-agent-mailbox`](../icons/projects/synthet-agent-mailbox) |
+| Synth Agent Swarm | synth-agent-swarm (was synthet-agent-swarm) | three linked nodes | [`icons/projects/synthet-agent-swarm`](../icons/projects/synthet-agent-swarm) |
 | Code Framework | synthet-code-framework | curly braces | [`icons/projects/synthet-code-framework`](../icons/projects/synthet-code-framework) |
-| LLM Wiki | synthet-llm-wiki | open book | [`icons/projects/synthet-llm-wiki`](../icons/projects/synthet-llm-wiki) |
+| Synth Agent Wiki | synth-agent-wiki (was synthet-llm-wiki) | open book | [`icons/projects/synthet-llm-wiki`](../icons/projects/synthet-llm-wiki) |
 | USB Switch | usb-switch | two opposing arrows | [`icons/projects/usb-switch`](../icons/projects/usb-switch) |
 | Synth Sync | synth-sync | two folded arrows forming an S, split by a diagonal break | [`icons/projects/synth-sync`](../icons/projects/synth-sync) |
 | Agent Flow | synth-agent-flow | ticket with notched sides and a forward arrow cut out | [`icons/projects/agent-flow`](../icons/projects/agent-flow) |
