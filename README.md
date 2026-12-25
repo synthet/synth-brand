@@ -1,4 +1,6 @@
-# synth-brand
+<img src="assets/icon-256.png" width="96" height="96" alt="Synth Brand icon">
+
+# Synth Brand
 
 The Synth family app icons: the shared visual system for the synthet tools and apps.
 
@@ -16,7 +18,7 @@ The renderer needs ImageMagick 7 (`magick`) with SVG support.
 
 This repo lists public products only. Private projects keep their marks in their own private repositories and render them with the same renderer and templates.
 
-History: extracted from [synthet/image-scoring-ui](https://github.com/synthet/image-scoring-ui) (`icons/` and `docs/ICON_FAMILY.md`) with its history, so that the fleet-wide icon system no longer lives in a photo-specific design package.
+History: extracted from [synthet/synth-photo-design](https://github.com/synthet/synth-photo-design), then named `image-scoring-ui` (`icons/` and `docs/ICON_FAMILY.md`), with its history, so that the fleet-wide icon system no longer lives in a photo-specific design package.
 
 ## Licence
 

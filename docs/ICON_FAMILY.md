@@ -97,6 +97,28 @@ Wiring by surface:
 - **Windows desktop shortcuts:** `IconLocation` = an installed copy of `app.ico` outside any git checkout (for
   example `%LOCALAPPDATA%\SynthIcons\<project>.ico`), so branch switches cannot remove it.
 
+## README header
+
+Every public repository with a mark starts its README the same way: the icon, the product name, one sentence.
+
+```markdown
+<img src="assets/icon-256.png" width="96" height="96" alt="Synth Brand icon">
+
+# Synth Brand
+
+The Synth family app icons: the shared visual system for the synthet tools and apps.
+```
+
+- **Icon:** the 256 px PNG of the project, shown at 96 x 96. Use a file in the same repository with a relative path, so
+  that the picture and the code change together. The usual place is `assets/icon-256.png`; a repository that already
+  keeps its rendered files elsewhere uses that file and gets no second copy.
+- **Alt text:** the product name and the word "icon".
+- **Title:** the product name from the *Fleet marks* table. A package or command name goes into the text below, not
+  into the title.
+- **Sentence:** what the product does, in the words of the GitHub description. Badges, warnings and pictures come after it.
+- **Forks** use their own mark and name, never the upstream logo, and name the upstream project right after the sentence.
+- **Exempt:** `synthet.github.io`, which has no product, and archived repositories.
+
 ## Checks
 
 `render_icons.py --check <out>` probes all four corners and edge midpoints of every PNG and ICO frame for the
