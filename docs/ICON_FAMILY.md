@@ -14,12 +14,12 @@ Synth forks of Zed and Warp (`synthet/zed` `assets/ICONS.md`, masters in
 | macOS plate | macOS app icons use Apple's grid: x/y 100, size 824, radius 185, with the mark scaled by 824/896 around the centre. At 32 px the plate is x/y 96, size 832, radius 187 (whole pixels) and the mark is not scaled. The masters keep the family plate; `render_icons.py --macos` makes the change |
 | Surround | transparent outside the plate at every size (no black frame on the Windows desktop) |
 | Mark | one idea in silver: gradient `#F8FAFC` to `#C3CFDC` to `#A9B7C6` (x2 0.65, y2 1) on the master, flat `#A9B7C6` on small masters |
-| Safe box | mark inside x/y 224..800 |
+| Safe box | `mark.svg`: mark inside x/y 224..800. The small masters have their own limit: x/y 192..832 for `mark-32.svg` and `mark-16.svg` (see Small sizes and 24 px) |
 | Distinctness | every mark is recognisable in grayscale at 16, 24 and 32 px; colour is never the differentiator, and neither is direction: a mirrored or turned copy of another mark is the same mark |
 | Variants | release channels share plate and mark; only the glyph tint differs (preview `#6897BB`, nightly `#9876AA`, dev `#CC7832`) |
 | Front-end tint | a second front end of the same app (a terminal UI beside the GUI) uses the same plate and mark with the glyph in `#6A8759` (Darcula green, `frontend_tint` in `tokens.json`), so the two shortcuts differ by colour. The grayscale rule still holds: the mark itself is shared. Example: Synthet Commander's `scmd.exe` (`render_icons.py --tint #6A8759`) |
 | Small sizes | hand-simplified `mark-32.svg` (bars >= 96 units, 32-unit grid) and `mark-16.svg` (bars >= 128 units, 64-unit grid). At 16 px the safe-box edges 224 and 800 fall on half pixels (3.5 and 12.5 px), so 16 px edges sit on 256..768 or 192..832; at 16 px keep only the element that tells the mark apart |
-| 24 px | the 32 px master shown pixel for pixel: the renderer crops the view to 128..896 and draws the plate at x/y 160, size 704, radius 144 (`frame_24` in `tokens.json`). Scaling it to 24 px would put every edge between two pixels. So a `mark-32.svg` must stay inside x/y 192..832 |
+| 24 px | the 32 px master shown pixel for pixel: the renderer crops the view to 128..896 and draws the plate at x/y 160, size 704, radius 144 (`frame_24` in `tokens.json`). Scaling it to 24 px would put every edge between two pixels. So the one limit for `mark-32.svg` is x/y 192..832, not the 224..800 of `mark.svg`; `lint_icons.py` checks it |
 | Rendering | rasterise each size directly from the vector (never downscale from 1024) |
 | Third-party marks | never copy or imitate another product's logo; draw the project's own idea |
 
@@ -103,10 +103,12 @@ Wiring by surface:
 transparent surround, confirms the ICO frame sizes, and that sub-256 frames are BMP32 and the 256 frame is PNG. When the output has a
 `macos/` folder, it also checks the `.icns` sizes and that every frame uses the macOS tile, not the family one.
 
-`lint_icons.py` checks the masters themselves for 16 px legibility: coordinates in `mark-16.svg` off the 64-unit
-grid, the share of blurred (partly covered) glyph pixels at 16 px, and pairs of marks whose glyphs overlap too much
+`lint_icons.py` checks the masters themselves for legibility at small sizes: coordinates in `mark-16.svg` off the 64-unit
+grid, `mark-32.svg` glyphs outside x/y 192..832 or with straight edges off the 32-unit grid, the share of blurred (partly covered) glyph pixels at 16 px, and pairs of marks whose glyphs overlap too much
 at 16, 24 or 32 px, also when one is mirrored. `--extra` compares with marks kept in other repos. The overlap ranks
-pairs for a look at the real sizes; it does not replace the look. It only reports by default; `--strict` exits 1 when anything is flagged.
+pairs for a look at the real sizes; it does not replace the look. Marks that broke the 32 px rules
+before the check existed are listed by name in the script and reported as accepted. It only reports by default;
+`--strict` exits 1 when anything else is flagged. `python -m unittest` in `icons/` (with Pillow) tests the 32 px checks.
 
 ```
 uv run --with pillow python icons/lint_icons.py [--strict] [--json report.json] [--extra <dir> ...]
