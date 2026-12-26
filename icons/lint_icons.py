@@ -58,7 +58,6 @@ BOUNDS_32_EXCEPTIONS = {
 }
 GRID_32_EXCEPTIONS = {
     "nwn-modules": "battlements and tower sides on an 8-unit grid",
-    "synth-agent-ssh": "the key shaft is x 464..560",
     "synthet-code-framework": "brace stems",
     "vexlum-scoring": "aperture blade edges",
     "win-gui-mcp": "the dark edge around the pointer ends at x 848",
