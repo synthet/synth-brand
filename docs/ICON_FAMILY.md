@@ -1,9 +1,9 @@
 # Icon family (Synth app icons)
 
-One visual family for every app, tool and web UI in the fleet. It is the family already shipped by the
-Synth forks of Zed and Warp (`synthet/zed` `assets/ICONS.md`, masters in
-`assets/branding/jetbrains-darcula-concepts/`). Templates, tokens, project masters and the renderer live in
-[`../icons/`](../icons/README.md).
+One visual family for every app, tool and web UI in the fleet. It is the family shipped by the
+Synth desktop apps (`synthet/synth-code`, `synthet/synth-term`, `synthet/herdr-app`). Templates, tokens,
+project masters and the renderer live in [`../icons/`](../icons/README.md); macOS grid rules, rollout
+history and the golden template live in [`MACOS_ICONS.md`](MACOS_ICONS.md).
 
 ## Rules
 
@@ -11,7 +11,7 @@ Synth forks of Zed and Warp (`synthet/zed` `assets/ICONS.md`, masters in
 |---|---|
 | Canvas | 1024 x 1024 vector master |
 | Plate | flat `#101014` rounded square: x/y 64, size 896, radius 184. No gradient, rim, bevel or shadow |
-| macOS plate | macOS app icons use Apple's grid: x/y 100, size 824, radius 185, with the mark scaled by 824/896 around the centre. At 32 px the plate is x/y 96, size 832, radius 187 (whole pixels) and the mark is not scaled. The masters keep the family plate; `render_icons.py --macos` makes the change |
+| macOS plate | macOS app icons use Apple's grid: x/y 100, size 824, radius 185, with the mark scaled by 824/896 around the centre. At 32 px the plate is x/y 96, size 832, radius 187 (whole pixels) and the mark is not scaled. Standard masters keep the family plate and `render_icons.py --macos` makes the change; forks with repo-local scripts use the golden templates `icons/templates/mark-macos-1024.svg` and `mark-macos-32.svg` (see [`MACOS_ICONS.md`](MACOS_ICONS.md)) |
 | Surround | transparent outside the plate at every size (no black frame on the Windows desktop) |
 | Mark | one idea in silver: gradient `#F8FAFC` to `#C3CFDC` to `#A9B7C6` (x2 0.65, y2 1) on the master, flat `#A9B7C6` on small masters |
 | Safe box | `mark.svg`: mark inside x/y 224..800. The small masters have their own limit: x/y 192..832 for `mark-32.svg` and `mark-16.svg` (see Small sizes and 24 px) |
@@ -93,6 +93,7 @@ Wiring by surface:
   builder config (`win.icon`, `linux.icon`) at the same files, and `mac.icon` at `macos/app.icns`.
 - **macOS app bundles:** run with `--macos`. Copy `macos/app.icns` into the bundle, or give `cargo bundle` the two
   PNGs. The `.icns` has no 16 px frame, because the 16 px mark has no room on the smaller tile; macOS scales one down.
+  Full wiring templates, verification checks and installed-app replacement steps are in [`MACOS_ICONS.md`](MACOS_ICONS.md).
 - **Expo:** run with `--expo` to also write `expo/`: `icon.png` (1024, opaque full-bleed plate; iOS masks it),
   `adaptive-foreground.png` (mark only on transparent, for `android.adaptiveIcon.foregroundImage`),
   `monochrome.png` (white mark, for `monochromeImage`), `splash-icon.png` (plated icon) and `favicon.png` (48).

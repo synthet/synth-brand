@@ -6,7 +6,8 @@ Synth app icon family: templates, tokens, fleet masters and the renderer. Rules 
 ```
 icons/
   tokens.json            plate, silver, tints, sizes
-  templates/             mark-1024.svg, mark-32.svg, mark-16.svg (start a new mark here)
+  templates/             mark-1024.svg, mark-32.svg, mark-16.svg (family masters);
+                         mark-macos-1024.svg, mark-macos-32.svg (golden macOS 824/832 px templates)
   projects/<app>/        mark.svg, mark-32.svg, mark-16.svg for each fleet app
   render_icons.py        masters -> PNG sizes, favicon.ico, app.ico, favicon.svg, touch/manifest icons;
                          --macos adds an .icns and PNGs on Apple's smaller tile
@@ -28,6 +29,6 @@ New mark:
    ```
 
 4. Check legibility at 16, 24 and 32 px: `uv run --with pillow python icons/lint_icons.py icons/projects/<app>`.
-5. Wire the outputs as described in `docs/ICON_FAMILY.md` (link `favicon.ico`, not `favicon.svg`).
+5. Wire the outputs as described in `docs/ICON_FAMILY.md` (link `favicon.ico`, not `favicon.svg`). For macOS app bundles, add `--macos` and follow [`../docs/MACOS_ICONS.md`](../docs/MACOS_ICONS.md).
 
 The agent skill that walks through this lives in `synthet-code-framework` (`.claude/skills/app-icons`).
