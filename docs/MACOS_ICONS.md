@@ -37,7 +37,7 @@ All public repos that ship macOS `.app` bundles migrated to the 824 px tile on 2
 | **Synth Code** | `synthet/synth-code` | `f87852a` / `251daf8` (PR #27) | 2026-12-23 00:15 | Updated `assets/branding/jetbrains-darcula-concepts/zed-macos.svg` to the 824 px plate and regenerated `crates/zed/resources/app-icon*{,@2x}.png` for all four channels (`stable`, `preview`, `nightly`, `dev`) |
 | **Synth Mux** | `synthet/herdr-app` | `4d8797b` (PR #6) | 2026-12-23 01:06 | Added `assets/icons/synth-mux-macos.svg` and regenerated `assets/icons/SynthMux.icns` (32–1024 px frames verified on Apple's grid) |
 
-Synthet Commander already uses `render_icons.py --macos` and ships with the 824 px tile.
+Apps rendered directly with `render_icons.py --macos` already ship with the 824 px tile.
 
 > **Why already-installed Macs can still look oversized:** macOS `.app` bundles built before the commits above
 > keep their old 896 px `.icns` inside `Contents/Resources/` until the app is rebuilt or its icon is replaced and
