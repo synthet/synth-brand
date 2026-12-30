@@ -97,6 +97,7 @@ Wiring by surface:
 - **Expo:** run with `--expo` to also write `expo/`: `icon.png` (1024, opaque full-bleed plate; iOS masks it),
   `adaptive-foreground.png` (mark only on transparent, for `android.adaptiveIcon.foregroundImage`),
   `monochrome.png` (white mark, for `monochromeImage`), `splash-icon.png` (plated icon) and `favicon.png` (48).
+  `--tint` colours the Expo glyph too, except `monochrome.png`, which stays white because Android recolours it.
 - **Windows desktop shortcuts:** `IconLocation` = an installed copy of `app.ico` outside any git checkout (for
   example `%LOCALAPPDATA%\SynthIcons\<project>.ico`), so branch switches cannot remove it.
 
