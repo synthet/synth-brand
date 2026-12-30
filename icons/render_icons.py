@@ -251,16 +251,19 @@ def _variant(source: Path, *, full_bleed: bool = False, glyph_only: bool = False
     return staged
 
 
-def render_expo(masters: Path, out: Path) -> list[Path]:
-    """Expo assets: opaque full-bleed iOS icon, Android adaptive foreground and monochrome, splash, web favicon."""
+def render_expo(masters: Path, out: Path, tint: str | None = None) -> list[Path]:
+    """Expo assets: opaque full-bleed iOS icon, Android adaptive foreground and monochrome, splash, web favicon.
+
+    ``tint`` colours the glyph like the other outputs; the monochrome image stays white, because Android
+    recolours it with the system theme."""
     master = masters / "mark.svg"
     expo = out / "expo"
     files = {
-        "icon.png": render_svg(_variant(master, full_bleed=True), 1024),
-        "adaptive-foreground.png": render_svg(_variant(master, glyph_only=True), 1024),
+        "icon.png": render_svg(_variant(master, full_bleed=True), 1024, tint),
+        "adaptive-foreground.png": render_svg(_variant(master, glyph_only=True), 1024, tint),
         "monochrome.png": render_svg(_variant(master, glyph_only=True, glyph_fill="#FFFFFF"), 1024),
-        "splash-icon.png": render_svg(master, 1024),
-        "favicon.png": render_svg(source_for(masters, 48), 48),
+        "splash-icon.png": render_svg(master, 1024, tint),
+        "favicon.png": render_svg(source_for(masters, 48), 48, tint),
     }
     corner = files["icon.png"].getpixel((0, 0))[3]
     if corner != 255:
@@ -337,7 +340,7 @@ def main(argv: list[str] | None = None) -> int:
         p.error("--masters and --out are required unless --check is given")
     written = render(a.masters, a.out, a.tint)
     if a.expo:
-        written += render_expo(a.masters, a.out)
+        written += render_expo(a.masters, a.out, a.tint)
     if a.macos:
         written += render_macos(a.masters, a.out, a.tint)
     print(f"Rendered and verified {len(written)} files under {a.out}")
